@@ -1,0 +1,35 @@
+{
+    "name": "tvguideapi/php-sdk",
+    "description": "PHP client for the TV Guide API: worldwide TV listings, what is on now, sport on TV and schedule history for 250 countries.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["tv guide", "tv listings", "epg", "xmltv", "tv schedule", "what's on tv", "sport on tv", "tv api", "electronic programme guide", "television"],
+    "homepage": "https://tvguideapi.com",
+    "support": {
+        "docs": "https://tvguideapi.com/documentation",
+        "email": "support@developerdata.net",
+        "issues": "https://github.com/TVGuideAPI-com/php-sdk/issues",
+        "source": "https://github.com/TVGuideAPI-com/php-sdk"
+    },
+    "authors": [
+        { "name": "DeveloperData.net", "homepage": "https://developerdata.net" }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": { "TVGuideAPI\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "TVGuideAPI\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit tests"
+    },
+    "minimum-stability": "stable"
+}
