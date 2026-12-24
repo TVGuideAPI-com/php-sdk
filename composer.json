@@ -7,12 +7,11 @@
     "homepage": "https://tvguideapi.com",
     "support": {
         "docs": "https://tvguideapi.com/documentation",
-        "email": "support@developerdata.net",
         "issues": "https://github.com/TVGuideAPI-com/php-sdk/issues",
         "source": "https://github.com/TVGuideAPI-com/php-sdk"
     },
     "authors": [
-        { "name": "DeveloperData.net", "homepage": "https://developerdata.net" }
+        { "name": "TV Guide API", "homepage": "https://tvguideapi.com" }
     ],
     "require": {
         "php": ">=8.1",

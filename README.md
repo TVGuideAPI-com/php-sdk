@@ -381,7 +381,7 @@ Every country has its own TV guide page: what is on now, the channels and their 
 | [Netherlands](https://tvguideapi.com/guide/netherlands) | [Colombia](https://tvguideapi.com/guide/colombia) | [Philippines](https://tvguideapi.com/guide/philippines) | [Morocco](https://tvguideapi.com/guide/morocco) |
 | [Portugal](https://tvguideapi.com/guide/portugal) | [Peru](https://tvguideapi.com/guide/peru) | [Indonesia](https://tvguideapi.com/guide/indonesia) | [Kenya](https://tvguideapi.com/guide/kenya) |
 | [Poland](https://tvguideapi.com/guide/poland) | [Panama](https://tvguideapi.com/guide/panama) | [Malaysia](https://tvguideapi.com/guide/malaysia) | [Israel](https://tvguideapi.com/guide/israel) |
-| [Croatia](https://tvguideapi.com/guide/croatia) | [Jamaica](https://tvguideapi.com/guide/jamaica) | [Singapore](https://tvguideapi.com/guide/singapore) | [Turkey](https://tvguideapi.com/guide/turkey) |
+| [Croatia](https://tvguideapi.com/guide/croatia) | [Jamaica](https://tvguideapi.com/guide/jamaica) | [Singapore](https://tvguideapi.com/guide/singapore) | [Turkey](https://tvguideapi.com/guide/turkiye) |
 | [Sweden](https://tvguideapi.com/guide/sweden) | | [Vietnam](https://tvguideapi.com/guide/vietnam) | |
 | [Norway](https://tvguideapi.com/guide/norway) | | [Hong Kong](https://tvguideapi.com/guide/hong-kong) | |
 | [Denmark](https://tvguideapi.com/guide/denmark) | | [Taiwan](https://tvguideapi.com/guide/taiwan) | |
@@ -393,13 +393,13 @@ Every other country is on the [coverage page](https://tvguideapi.com/coverage).
 
 - [MCP server](https://tvguideapi.com/mcp): the API as tools for Claude, ChatGPT and other agents
 - [Agent skill](https://tvguideapi.com/skill.md) and [llms.txt](https://tvguideapi.com/llms.txt)
-- [The manual](https://tvguideapi.com/documentation/manual) as one page
+- [The manual](https://tvguideapi.com/documentation/manual.md) as one page
 
 ## Support
 
 - Documentation: [tvguideapi.com/documentation](https://tvguideapi.com/documentation)
 - API status: [tvguideapi.com/status](https://tvguideapi.com/status)
 - Bugs in this client: [open an issue](https://github.com/TVGuideAPI-com/php-sdk/issues)
-- Everything else: support@developerdata.net
+- Everything else: [tvguideapi.com/support](https://tvguideapi.com/support)
 
-The TV Guide API is run by [DeveloperData.net](https://developerdata.net). This client is MIT licensed; see [LICENSE](LICENSE). The data you read through it is under the [terms of the API](https://tvguideapi.com/terms).
+This client is MIT licensed; see [LICENSE](LICENSE). The data you read through it is under the [terms of the API](https://tvguideapi.com/terms).
