@@ -1,6 +1,5 @@
 # TV Guide API for PHP
 
-[![Packagist](https://img.shields.io/badge/packagist-tvguideapi%2Fphp--sdk-f28d1a)](https://packagist.org/packages/tvguideapi/php-sdk)
 [![PHP](https://img.shields.io/badge/php-%3E%3D8.1-777bb4)](https://www.php.net/)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-22c55e)](LICENSE)
 [![API status](https://img.shields.io/badge/API-status-1f5bff)](https://tvguideapi.com/status)

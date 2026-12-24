@@ -3,7 +3,7 @@
     "description": "PHP client for the TV Guide API: worldwide TV listings, what is on now, sport on TV and schedule history for 250 countries.",
     "type": "library",
     "license": "MIT",
-    "keywords": ["tv guide", "tv listings", "epg", "xmltv", "tv schedule", "what's on tv", "sport on tv", "tv api", "electronic programme guide", "television"],
+    "keywords": ["tv guide", "tv listings", "epg", "xmltv", "tv schedule", "what is on tv", "sport on tv", "tv api", "electronic programme guide", "television"],
     "homepage": "https://tvguideapi.com",
     "support": {
         "docs": "https://tvguideapi.com/documentation",
