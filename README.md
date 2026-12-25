@@ -44,7 +44,7 @@ foreach ($tvg->countryNow('GB') as $row) {
 
 ## Why the TV Guide API
 
-- 250 countries and tens of thousands of channels, from broadcasters' own guides, open XMLTV sources and our own collectors, joined to one channel registry. See [coverage by country](https://tvguideapi.com/coverage).
+- 250 countries and tens of thousands of channels, joined to one channel registry. See [coverage by country](https://tvguideapi.com/coverage).
 - Every listing checked against the other feeds for the same channel, with shifted clocks put right and the confidence said on each slot.
 - Programmes joined to their show and episode (season, number, episode name, first air date, cast), so a slot is more than a title.
 - Sport on TV: fixtures found in every country's guides, with every channel showing each match and whether it is live.
