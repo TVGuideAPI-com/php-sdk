@@ -10,7 +10,7 @@ $since = is_file($state) ? trim((string) file_get_contents($state)) : gmdate('Y-
 $started = gmdate('Y-m-d\TH:i:s\Z');
 
 foreach ($tvg->paginate('/v1/changes', ['since' => $since, 'country' => 'GB']) as $change) {
-    // apply $change to your own store: moved, added or removed
-    echo $change['change'], '  ', $change['title'] ?? '', "\n";
+    // apply $change to your own store: added, removed, moved or changed
+    echo $change['op'], '  ', $change['title'] ?? '', "\n";
 }
 file_put_contents($state, $started);

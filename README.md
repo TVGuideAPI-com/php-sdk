@@ -15,7 +15,7 @@ The official PHP client for the [TV Guide API](https://tvguideapi.com): worldwid
 $tvg = new TVGuideAPI\Client(getenv('TVG_KEY'));
 
 foreach ($tvg->countryNow('GB') as $row) {
-    echo $row['name'], ': ', $row['now']['title'], "\n";
+    echo $row['name'], ': ', $row['now']['title'] ?? '', "\n";
 }
 ```
 
@@ -44,7 +44,7 @@ foreach ($tvg->countryNow('GB') as $row) {
 
 ## Why the TV Guide API
 
-- 250 countries and tens of thousands of channels, joined to one channel registry. See [coverage by country](https://tvguideapi.com/coverage).
+- 250 countries and tens of thousands of channels, from broadcasters' own guides, open XMLTV sources and our own collectors, joined to one channel registry. See [coverage by country](https://tvguideapi.com/coverage).
 - Every listing checked against the other feeds for the same channel, with shifted clocks put right and the confidence said on each slot.
 - Programmes joined to their show and episode (season, number, episode name, first air date, cast), so a slot is more than a title.
 - Sport on TV: fixtures found in every country's guides, with every channel showing each match and whether it is live.
@@ -117,7 +117,7 @@ $tvg->channelNext('ch_32gwq228', 5);
 
 // programmes airing live, and new series and season premieres
 $tvg->live(['country' => 'GB']);
-$tvg->premieres(['country' => 'GB', 'days' => 7]);
+$tvg->premieres(['country' => 'GB', 'date' => '2026-12-26']);
 ```
 
 Docs: [country now](https://tvguideapi.com/documentation/countries-country-now), [tonight](https://tvguideapi.com/documentation/countries-country-tonight), [now](https://tvguideapi.com/documentation/now), [next](https://tvguideapi.com/documentation/next), [channel now](https://tvguideapi.com/documentation/channels-id-now), [live](https://tvguideapi.com/documentation/live), [premieres](https://tvguideapi.com/documentation/premieres).
@@ -159,14 +159,14 @@ Docs: [countries](https://tvguideapi.com/documentation/countries), [a country](h
 
 ```php
 // football on TV in the UK this week, with every channel showing each match
-$games = $tvg->events(['country' => 'GB', 'sport' => 'football', 'days' => 7]);
-
-foreach ($games as $e) {
-    $who = $tvg->eventBroadcasts($e['id'], ['country' => 'GB']);
+$week = ['from' => '2026-12-26', 'to' => '2027-01-02', 'include' => 'broadcasts'];
+foreach ($tvg->events(['country' => 'GB', 'sport' => 'football'] + $week) as $e) {
+    $live = array_filter($e['broadcasts'], fn($b) => $b['status'] === 'live');
+    echo $e['start'], ' ', $e['name'], ': ', implode(', ', array_column($live, 'channel_name')), "\n";
 }
 
 $tvg->liveEvents(['country' => 'US']);
-$tvg->upcomingEvents(['sport' => 'basketball']);
+$tvg->upcomingEvents(['country' => 'GB', 'hours' => 48]);
 $tvg->sports();
 $tvg->leagues(['sport' => 'football']);
 
@@ -188,8 +188,8 @@ $tvg->show($show['id']);
 $tvg->showEpisodes($show['id']);
 $tvg->showCast($show['id']);
 $tvg->showAirings($show['id']);       // where and when it airs next, every channel and country
-$tvg->episode('ep_123');
-$tvg->episodeAirings('ep_123');
+$tvg->episode('ep_6mkf54vj');
+$tvg->episodeAirings('ep_6mkf54vj');
 $tvg->networks(['country' => 'GB']);
 $tvg->streaming();
 ```
@@ -206,7 +206,7 @@ On the Archive plan, any channel's past schedules over any window of up to 31 da
 $tvg->history('ch_32gwq228', '2015-12-24', '2015-12-26');
 
 // every past airing of a show
-$tvg->showHistory('show_4821');
+$tvg->showHistory('sh_yhtnwyzy', ['from' => '2026-11-01', 'to' => '2026-11-30']);
 ```
 
 Docs: [channel history](https://tvguideapi.com/documentation/channels-id-history), [show history](https://tvguideapi.com/documentation/shows-id-history). How far back each country goes is on its [coverage page](https://tvguideapi.com/coverage).

@@ -8,7 +8,7 @@ use TVGuideAPI\Exception\{AuthenticationException, UpgradeRequiredException, Rat
 $tvg = new TVGuideAPI\Client(getenv('TVG_KEY') ?: '');
 try {
     $u = $tvg->usage();
-    echo 'Calls today: ', $u->data[0]['calls_today'] ?? '?', ', left this minute: ', $u->rateLimit['remaining'] ?? '?', "\n";
+    echo 'Calls today: ', $u->data['calls_today'] ?? '?', ', left this minute: ', $u->rateLimit['remaining'] ?? '?', "\n";
     $tvg->countryNow('GB');
 } catch (AuthenticationException $e) {
     echo "Key missing or not valid: https://tvguideapi.com/account\n";
